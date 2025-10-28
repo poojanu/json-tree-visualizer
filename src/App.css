@@ -1,0 +1,34 @@
+/* ===== App.css ===== */
+
+/* Container styling override (if needed) */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* React Flow customization (optional) */
+.react-flow__node {
+  border-radius: 10px !important;
+  font-weight: 500;
+}
+
+/* Hover highlight for nodes (optional aesthetic) */
+.react-flow__node:hover {
+  transform: scale(1.05);
+  cursor: grab;
+}
+
+/* Smooth appearance for buttons and text areas */
+button, textarea {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Light shadow for depth */
+.shadow-lg {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
