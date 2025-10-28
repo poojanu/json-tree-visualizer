@@ -4,19 +4,19 @@ A React + Vite + Tailwind + React Flow web app that visualizes JSON data as an i
 
 ## ✨ Features
 - Paste any JSON → see a live visual tree
-- Validate JSON format
+- Validate JSON format instantly
 - Search for any key or value
 - Auto-zoom to matching node
-- Clean glowing dark UI
+- Clean, glowing dark UI
 
 ## 🧠 Tech Stack
 - React
+- Vite
 - Tailwind CSS
 - React Flow
-- Vite
 
 ## 🚀 Live Demo
-🔗 [https://json-tree-visualizer.vercel.app](https://json-tree-visualizer.vercel.app)
+🔗 **[json-tree-visualizer.vercel.app](https://json-tree-visualizer.vercel.app)**
 
 ## 🗂️ Repository
-🔗 [https://github.com/<your-username>/json-tree-visualizer](https://github.com/<poojanu>/json-tree-visualizer)
+🔗 **[github.com/poojanu/json-tree-visualizer](https://github.com/poojanu/json-tree-visualizer)**
